@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Drisha Bhimte — Electrical Engineer</title>
+<meta name="description" content="Portfolio of Drisha Bhimte — Electrical Engineering student focused on power systems, transmission lines and electrical motors." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="spark is-hidden" id="spark"></div>
+<div class="trace-rail" id="traceRail">
+  <div class="trace-rail__fill" id="traceFill"></div>
+  <div class="trace-dots" id="traceDots"></div>
+</div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Drisha Bhimte — home">
+      <span class="logo-node">
+        <span class="logo-node__text">DB</span>
+      </span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#skills" data-nav>Skills</a>
+      <a href="#experience" data-nav>Internships</a>
+      <a href="#projects" data-nav>Projects</a>
+      <a href="#certifications" data-nav>Certs</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+
+    <div class="nav__right">
+      <span class="hud">
+        <span id="hudTime" class="hud__time">--:--:--</span>
+        <span class="hud__sep"></span>
+        <span>IST</span>
+      </span>
+      <span class="status-pill">
+        <span class="status-dot"></span>
+        Open to opportunities
+      </span>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <canvas id="pulseCanvas" class="hero__canvas"></canvas>
+      <div class="hero__glow hero__glow--a"></div>
+      <div class="hero__glow hero__glow--b"></div>
+      <div class="hero__glow hero__glow--c"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__copy fade-up">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT STATUS — LIVE</p>
+        <h1 class="hero__name">Drisha Bhimte</h1>
+        <p class="hero__role">
+          <span id="typewriter" class="typewriter">Electrical Engineer</span>
+        </p>
+        <p class="hero__subtext">
+          I work where current meets control — power systems, transmission lines and the motors
+          that keep everything turning, with a growing toolkit in automation and simulation.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero__panel fade-up" style="--delay: 0.15s">
+        <div class="panel tilt">
+          <div class="panel__head">
+            <span class="panel__dot"></span>
+            <span class="panel__id">NAMEPLATE: DRISHA_BHIMTE</span>
+            <span class="panel__tag">RATED</span>
+          </div>
+          <div class="panel__divider"></div>
+          <dl class="panel__rows">
+            <div class="panel__row">
+              <dt>BRANCH</dt>
+              <dd>Electrical Engineering</dd>
+            </div>
+            <div class="panel__row">
+              <dt>BASE</dt>
+              <dd>Nagpur, Maharashtra, IN</dd>
+            </div>
+            <div class="panel__row">
+              <dt>GPA</dt>
+              <dd>8.85 / 10.00</dd>
+            </div>
+            <div class="panel__row">
+              <dt>FOCUS</dt>
+              <dd>Power Systems · Motors · Automation</dd>
+            </div>
+          </dl>
+          <div class="panel__divider"></div>
+          <div class="panel__graph">
+            <span class="panel__graph-label">LOAD CURVE</span>
+            <svg viewBox="0 0 220 56" preserveAspectRatio="none" class="sparkline">
+              <defs>
+                <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--copper)" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="var(--copper)" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <polyline class="sparkline__fill" points="0,46 30,42 60,44 90,30 120,33 150,18 180,20 220,6 220,56 0,56" fill="url(#sparkFill)" stroke="none"/>
+              <polyline class="sparkline__line" points="0,46 30,42 60,44 90,30 120,33 150,18 180,20 220,6" fill="none"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section__inner about">
+      <div class="about__visual fade-up">
+        <div class="chip tilt">
+          <div class="chip__face">
+            <img src="profile.jpg" alt="Drisha Bhimte" class="chip__photo" loading="lazy">
+            <span class="chip__pulse"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__copy fade-up" style="--delay: 0.1s">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — ABOUT</p>
+        <h2 class="section__title">Electrical engineer, drawn to how power actually moves.</h2>
+        <p class="section__lede">
+          I'm an Electrical Engineering student with a steady interest in power systems and
+          electrical motors — how voltage gets generated, stepped, transmitted and finally put to
+          work in a single or three-phase motor. I like the discipline of it: every wire, winding
+          and relay has a reason for being exactly where it is.
+        </p>
+        <p class="section__lede">
+          Alongside coursework, I've spent time on hands-on fault-finding and repair of A.C. and
+          D.C. motors, simulated sensor-based control circuits, and stayed active in IEEE-SSIT and
+          ISHRAE. I'm passionate about learning and adapt quickly to new environments — equally
+          comfortable in a lab, a hackathon, or in front of a panel.
+        </p>
+
+        <div class="facts">
+          <div class="facts__item">
+            <span class="facts__label">EDUCATION</span>
+            <span class="facts__value">B.Tech, Electrical Engineering — GHRCE, 2023–2027</span>
+          </div>
+          <div class="facts__item">
+            <span class="facts__label">COMMITTEE ROLE</span>
+            <span class="facts__value">Vice-Chair, IEEE-SSIT</span>
+          </div>
+          <div class="facts__item">
+            <span class="facts__label">MEMBERSHIP</span>
+            <span class="facts__value">Certified Member, ISHRAE</span>
+          </div>
+          <div class="facts__item">
+            <span class="facts__label">LOCATION</span>
+            <span class="facts__value">Nagpur, Maharashtra, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section--alt" id="skills">
+    <div class="section__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — SKILLS</p>
+      <h2 class="section__title">The toolkit behind the circuits.</h2>
+
+      <div class="skills fade-up">
+        <div class="skills__group">
+          <span class="skills__cat">Technical Skills</span>
+          <div class="chips">
+            <span class="chip-tag">MATLAB</span>
+            <span class="chip-tag">PLC</span>
+            <span class="chip-tag">SCADA</span>
+          </div>
+        </div>
+        <div class="skills__group">
+          <span class="skills__cat">Simulation Tools</span>
+          <div class="chips">
+            <span class="chip-tag">Proteus</span>
+            <span class="chip-tag">Tinkercad</span>
+          </div>
+        </div>
+        <div class="skills__group">
+          <span class="skills__cat">Core Foundations</span>
+          <div class="chips">
+            <span class="chip-tag">Power Systems</span>
+            <span class="chip-tag">Transmission Lines</span>
+            <span class="chip-tag">Electrical Motors</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="soft-skills fade-up" style="--delay: 0.1s">
+        <span class="skills__cat">Also brings to the table</span>
+        <div class="chips">
+          <span class="chip-tag chip-tag--volt">Leadership</span>
+          <span class="chip-tag chip-tag--volt">Presentation Skills</span>
+          <span class="chip-tag chip-tag--volt">Problem Solving</span>
+          <span class="chip-tag chip-tag--volt">Communication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERNSHIPS ===== -->
+  <section class="section" id="experience">
+    <div class="section__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — INTERNSHIPS</p>
+      <h2 class="section__title">Where the hands-on learning happened.</h2>
+
+      <div class="timeline">
+        <div class="timeline__item fade-up">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card tilt">
+            <div class="timeline__head">
+              <h3>Fault Finding &amp; Repair — A.C./D.C. Motors</h3>
+              <span class="timeline__date">One Month</span>
+            </div>
+            <p class="timeline__org">ELMECH Company, Nagpur</p>
+            <ul class="timeline__list">
+              <li>Worked hands-on with fault diagnosis and repair of A.C. and D.C. motors.</li>
+              <li>Built practical understanding of motor winding faults, insulation issues and repair procedures.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip-tag">A.C. Motors</span>
+              <span class="chip-tag">D.C. Motors</span>
+              <span class="chip-tag">Fault Diagnosis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item fade-up" style="--delay: 0.08s">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card tilt">
+            <div class="timeline__head">
+              <h3>Social Worker — Project IKSHANA</h3>
+              <span class="timeline__date">Fifteen Days</span>
+            </div>
+            <p class="timeline__org">Anmol Foundation (NGO)</p>
+            <ul class="timeline__list">
+              <li>Served underprivileged children as part of project "IKSHANA."</li>
+              <li>Worked directly within the community on outreach and support activities.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip-tag">Community Service</span>
+              <span class="chip-tag">Outreach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section--alt" id="projects">
+    <div class="section__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — PROJECTS</p>
+      <h2 class="section__title">Things I've designed and built.</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card fade-up tilt">
+          <div class="project-card__top">
+            <span class="project-card__tag">RENEWABLE · MECHANICAL</span>
+          </div>
+          <h3>Sun Tracking System</h3>
+          <p>Non-electrical sun-tracking device that optimizes solar panel movement to maximize energy capture and ensure reliable power output.</p>
+          <div class="chips">
+            <span class="chip-tag">Solar Energy</span>
+            <span class="chip-tag">Mechanical Design</span>
+          </div>
+        </article>
+
+        <article class="project-card fade-up tilt" style="--delay: 0.06s">
+          <div class="project-card__top">
+            <span class="project-card__tag">SENSOR · SIMULATION</span>
+          </div>
+          <h3>Automatic Headlight Sensor</h3>
+          <p>Sensor-based automatic lighting system designed and simulated in Proteus and Tinkercad, improving energy efficiency through automated ON/OFF control. Built and tested as part of a team.</p>
+          <div class="chips">
+            <span class="chip-tag">Proteus</span>
+            <span class="chip-tag">Tinkercad</span>
+            <span class="chip-tag">Team Project</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-cta fade-up">
+        <p>More projects in progress as coursework continues.</p>
+        <a href="#contact" class="btn btn--ghost">Let's Connect →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section class="section" id="certifications">
+    <div class="section__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — CERTIFICATIONS</p>
+      <h2 class="section__title">Proof of the reps put in.</h2>
+
+      <div class="certs fade-up">
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">GATE Qualified</p>
+            <p class="certs__issuer">Electrical Engineering Branch</p>
+          </div>
+        </div>
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">Brand Building Hackathon — Winner</p>
+            <p class="certs__issuer">Jhulelal Institute of Technology</p>
+          </div>
+        </div>
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">Vice-Chair, IEEE-SSIT</p>
+            <p class="certs__issuer">Ex-Joint Treasurer, College Committee</p>
+          </div>
+        </div>
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">Certified Member</p>
+            <p class="certs__issuer">ISHRAE</p>
+          </div>
+        </div>
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">Elite — Top 5%</p>
+            <p class="certs__issuer">NPTEL, Retail Management</p>
+          </div>
+        </div>
+        <div class="certs__item">
+          <span class="certs__dot"></span>
+          <div>
+            <p class="certs__title">Smart India Hackathon — Level 1 Qualified</p>
+            <p class="certs__issuer">2024 &amp; 2025</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--alt" id="contact">
+    <div class="section__inner">
+      <p class="eyebrow"><span class="eyebrow__dot"></span>CIRCUIT — CONTACT</p>
+      <h2 class="section__title">Let's build something that powers up.</h2>
+      <p class="section__lede contact__lede">
+        Open to electrical engineering roles, internships and collaborations —
+        based in Nagpur, happy to work on-site or remote.
+      </p>
+
+      <div class="contact-grid fade-up">
+        <a href="mailto:drishabhimte@gmail.com?subject=Let%27s%20Connect" class="contact-card">
+          <span class="contact-card__label">EMAIL</span>
+          <span class="contact-card__value">drishabhimte@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/drisha-bhimte-b191a427b" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-card__label">LINKEDIN</span>
+          <span class="contact-card__value">drisha-bhimte</span>
+        </a>
+        <div class="contact-card">
+          <span class="contact-card__label">LOCATION</span>
+          <span class="contact-card__value">Nagpur, Maharashtra, IN</span>
+        </div>
+
+      </div>
+      <div class="social-row fade-up" style="--delay: 0.1s">
+        <a href="https://www.linkedin.com/in/drisha-bhimte-b191a427b" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Drisha Bhimte — designed &amp; built from scratch with HTML, CSS &amp; JavaScript.</p>
+  <a href="#top" class="footer__top" aria-label="Back to top">↑ Top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
